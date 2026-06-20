@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "costsight-proxy",
+  "main": "src/index.ts",
+  "compatibility_date": "2024-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "vars": {},
+  "dev": {
+    "port": 8787,
+    "local_protocol": "http"
+  },
+  "define": {
+    "process.env.NODE_ENV": "\"production\""
+  }
+}
